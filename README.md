@@ -1,7 +1,7 @@
 # Hi I'm Pranae Harirajan
 
 ### Currently
-- **Senior design:** UCR Team 1 in the Dassault Systèmes university drone competition. I'm on the flight-controller team (PX4 vs. ArduPilot) and the telemetry team.
+- **Senior design:** UCR Team 1 in the Dassault Systèmes university drone competition. I'm on the flight-controller team, currently developing a lightweight vision model and autonomy development for the drone's automated payload pickup, drop off, and terminal clear.
 - **President, ITE at UCR:** running the Institute of Transportation Engineers student chapter.
 
 ### Projects
@@ -13,9 +13,9 @@
 
 ### Tools
 **Languages:** Python, C/C++, AVR Assembly
-**Robotics:** ROS 2, Gazebo, PX4 / ArduPilot, MATLAB Simulink --> Still learning all of em heh
+**Robotics:** ROS 2, Gazebo, PX4 / ArduPilot, TensorRT, MATLAB Simulink --> Still learning all of em heh
 **Hardware:** ATmega328P, PlatformIO, LTspice, oscilloscopes, logic analyzers
-**Workflow:** Ubuntu, Docker, GitHub Actions, Claude Code
+**Workflow:** Ubuntu, Docker, GitHub Actions, Claude Code, WSL2
 
 ### Contact
 pranae.ah@gmail.com · [LinkedIn](https://linkedin.com/in/PranaeHarirajan)
